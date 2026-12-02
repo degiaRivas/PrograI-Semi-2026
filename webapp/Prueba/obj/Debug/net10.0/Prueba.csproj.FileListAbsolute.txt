@@ -341,9 +341,11 @@ C:\Users\alber\Desktop\PrograI-Semi-2026\webapp\Prueba\bin\Debug\net10.0\System.
 C:\Users\alber\Desktop\PrograI-Semi-2026\webapp\Prueba\bin\Debug\net10.0\runtimes\win\lib\net10.0\System.Security.Cryptography.Pkcs.dll
 C:\Users\alber\Desktop\PrograI-Semi-2026\webapp\Prueba\obj\Debug\net10.0\compressed\ff42darpni-{0}-dzlss7swoz-dzlss7swoz.gz
 C:\Users\alber\Desktop\PrograI-Semi-2026\webapp\Prueba\obj\Debug\net10.0\compressed\bedq2pburd-{0}-jmjgmkhxhe-jmjgmkhxhe.gz
-C:\Users\alber\Desktop\PrograI-Semi-2026\webapp\Prueba\obj\Debug\net10.0\compressed\t6ycg6dnm3-{0}-jr3eewybai-jr3eewybai.gz
 C:\Users\alber\Desktop\PrograI-Semi-2026\webapp\Prueba\obj\Debug\net10.0\compressed\uy48h3tap5-{0}-ee1yyaukqb-ee1yyaukqb.gz
 C:\Users\alber\Desktop\PrograI-Semi-2026\webapp\Prueba\obj\Debug\net10.0\compressed\f671pnfobl-{0}-s7qcdqzc5u-s7qcdqzc5u.gz
-C:\Users\alber\Desktop\PrograI-Semi-2026\webapp\Prueba\obj\Debug\net10.0\compressed\vlw77kn6s7-{0}-zrqmmjwvsj-zrqmmjwvsj.gz
 C:\Users\alber\Desktop\PrograI-Semi-2026\webapp\Prueba\obj\Debug\net10.0\compressed\ciqqt6eyn9-{0}-55dsxpdzkn-55dsxpdzkn.gz
 C:\Users\alber\Desktop\PrograI-Semi-2026\webapp\Prueba\obj\Debug\net10.0\compressed\d6jkpmit4u-{0}-me8zt654k0-me8zt654k0.gz
+C:\Users\alber\Desktop\PrograI-Semi-2026\webapp\Prueba\obj\Debug\net10.0\compressed\olm7000rxe-{0}-itxldud5g9-itxldud5g9.gz
+C:\Users\alber\Desktop\PrograI-Semi-2026\webapp\Prueba\obj\Debug\net10.0\compressed\t6ycg6dnm3-{0}-4q18awv2zf-4q18awv2zf.gz
+C:\Users\alber\Desktop\PrograI-Semi-2026\webapp\Prueba\obj\Debug\net10.0\compressed\5qhqkcfix8-{0}-fojlkw6g59-fojlkw6g59.gz
+C:\Users\alber\Desktop\PrograI-Semi-2026\webapp\Prueba\obj\Debug\net10.0\compressed\vlw77kn6s7-{0}-ugffma5zbw-ugffma5zbw.gz
