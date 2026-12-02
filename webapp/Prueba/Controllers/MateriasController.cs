@@ -1,6 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Prueba.Models;
+using webapp.Models;
 
 [Route("api/[controller]")]
 [ApiController]
